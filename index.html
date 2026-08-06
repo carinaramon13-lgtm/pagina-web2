@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi Nueva Pagina Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-danger-subtle">
+  <div class="container-fluid">
+     <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="logo.png" alt="Bootstrap" width="70">
+    </a>
+  </div>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="bebidas.html">Bebidas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="postres.html">Postres</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" style="max-height: 600px;">
+      <img src="img1.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" style="max-height: 600px;">
+      <img src="img2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" style="max-height: 600px;">
+      <img src="img3.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<div class="promo mt-5">
+  <h1 style="text-align: center;">
+    Bienvenidos
+  </h1>
+  <p style="text-align: justify;font-size: 20px;width: 80%;margin: auto;line-height: 1.6;">
+    Explora el fascinante mundo de la gastronomía coreana. Descubre sus platillos tradicionales, bebidas y postres más populares, y conoce un poco más sobre la cultura y los sabores que hacen única a la cocina de Corea del Sur. ¡Esperamos que disfrutes tu visita!
+  </p>
+</div>
+
+
+  <div class="tarjetas d-flex mt-5 justify-content-center gap-4 bg-warning-subtle">
+  <div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="img4.jpg" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Bibimbap</h5>
+        <p class="card-text">Se sirve en un cuenco de piedra o cerámica muy caliente. El calor tuesta ligeramente el arroz del fondo mientras se mezclan los ingredientes.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="img5.jpg" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Bulgogi</h5>
+        <p class="card-text">La carne se marina en una salsa que incluye salsa de soja, azúcar, aceite de sésamo, ajo y puré de frutas para ablandarla y darle un toque dulce.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- BEBIDAS CALIENTES -->
+<div class="container mt-5" id="calientes">
+    <h2 class="text-center">MENÚ</h2>
+
+<div class="row row-cols-1 row-cols-md-3 g-4 mt-5">
+<div class="col">
+ <div class="card" style="width: 18rem;">
+  <img src="img6.jpg" class="card-img-top" alt="..." style="max-height: 250px;object-fit: cover;">
+  <div class="card-body">
+    <h5 class="card-title">Japchae</h5>
+    <p class="card-text">Fideos transparentes de camote o batata. Se saltean con verduras y carne.</p>
+    <a href="#" class="btn btn-primary">Ver más</a>
+  </div>
+</div>
+</div>
+  
+  <div class="col">
+ <div class="card" style="width: 18rem;">
+  <img src="img7.jpg" class="card-img-top" alt="..." style="max-height: 250px;object-fit: cover;">
+  <div class="card-body">
+    <h5 class="card-title">Bibimbap</h5>
+    <p class="card-text">Arroz con vegetales, carne, huevo frito y salsa picante. Incluye acompañamientos coreanos.</p>
+    <a href="#" class="btn btn-primary">Ver más</a>
+  </div>
+</div>
+</div>
+  
+  <div class="col">
+ <div class="card" style="width: 18rem;">
+  <img src="img8.jpg" class="card-img-top" alt="..." style="max-height: 250px;object-fit: cover;">
+  <div class="card-body">
+    <h5 class="card-title">Combo Fusión</h5>
+    <p class="card-text">"Bowl coreano de arroz y croissant sándwich. Perfecto para el desayuno."</p>
+    <a href="#" class="btn btn-primary">Ver más</a>
+  </div>
+</div>
+</div>
+  
+  <div class="col">
+ <div class="card" style="width: 18rem;">
+  <img src="img9.jpg" class="card-img-top" alt="..." style="max-height: 250px;object-fit: cover;">
+  <div class="card-body">
+    <h5 class="card-title">Combo Coreano</h5>
+    <p class="card-text">Bowl de arroz estilo coreano con ensalada y corn dogs. Ideal para compartir.</p>
+    <a href="#" class="btn btn-primary">Ver más</a>
+  </div>
+</div>
+</div>
+
+<div class="col">
+ <div class="card" style="width: 18rem;">
+  <img src="img10.jpg" class="card-img-top" alt="..." style="max-height: 250px;object-fit: cover;">
+  <div class="card-body">
+    <h5 class="card-title">Tteokbokki </h5>
+    <p class="card-text">Pastelitos de arroz cilíndricos,bañados en una salsa roja picante y dulce hecha con gochujang.</p>
+    <a href="#" class="btn btn-primary">Ver más</a>
+  </div>
+</div>
+</div>
+
+<div class="col">
+ <div class="card" style="width: 18rem;">
+  <img src="img11.jpg" class="card-img-top" alt="..." style="max-height: 250px;object-fit: cover;">
+  <div class="card-body">
+    <h5 class="card-title">Jeongol Coreano</h5>
+    <p class="card-text">Olla caliente con caldo sabroso, tofu, verduras, carne y fideos. Se sirve con banchan.</p>
+    <a href="#" class="btn btn-primary">Ver más</a>
+  </div>
+</div>
+</div>
+
+<div class="col">
+ <div class="card" style="width: 18rem;">
+  <img src="img12.jpg" class="card-img-top" alt="..." style="max-height: 250px;object-fit: cover;">
+  <div class="card-body">
+    <h5 class="card-title">Kimbap </h5>
+    <p class="card-text">Rollitos de arroz con alga nori, rellenos de verduras, huevo y jamón. Cortados en bocados perfectos para compartir.</p>
+    <a href="#" class="btn btn-primary">Ver más</a>
+  </div>
+</div>
+</div>
+
+<div class="col">
+ <div class="card" style="width: 18rem;">
+  <img src="img13.jpg" class="card-img-top" alt="..." style="max-height: 250px;object-fit: cover;">
+  <div class="card-body">
+    <h5 class="card-title">Pollo y carnes a la parrilla</h5>
+    <p class="card-text">Es carne marinada en salsa de soja dulce y asada a la parrilla</p>
+    <a href="#" class="btn btn-primary">Ver más</a>
+  </div>
+</div>
+</div>
+
+<div class="col">
+ <div class="card" style="width: 18rem;">
+  <img src="img14.jpg" class="card-img-top" alt="..." style="max-height: 250px;object-fit: cover;">
+  <div class="card-body">
+    <h5 class="card-title">Jeongol Familiar</h5>
+    <p class="card-text">Olla caliente coreana con caldo, verduras, carne y acompañamientos. Ideal para compartir en mesa.</p>
+    <a href="#" class="btn btn-primary">Ver más</a>
+  </div>
+</div>
+</div>
+
+<footer style="background-color: #1A252C; color: #FFFFFF; padding: 10px; text-align: center; font-family: sans-serif; position: relative; bottom: 0; width: 100%;">
+    <p>&copy; 2026 Gastronomía Coreanos.</p>
+    <p>Diseñado con ❤️ en Santa Cruz Barillas.</p>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
